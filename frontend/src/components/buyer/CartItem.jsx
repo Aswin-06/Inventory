@@ -21,7 +21,7 @@ function CartItem() {
     return (
         <div className="cart-item-container">
             <AboutPro />
-            <button onClick={removeFromCart} className="remove-button">
+            <button onClick={removeFromCart} className="remove-button btn-quiet">
                 Remove from cart
             </button>
         </div>

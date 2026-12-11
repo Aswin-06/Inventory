@@ -1,34 +1,36 @@
 .aboutpro-container {
-    background-color: #ffffff;
-    padding: 1.5rem 2rem;
-    margin: 2rem auto;
-    max-width: 600px;
-    border-radius: 12px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-    font-family: 'Segoe UI', sans-serif;
-    color: #333;
-}
-
-.aboutpro-container p,
-.aboutpro-container h3 {
-    text-transform: capitalize;
-    margin: 0.5rem 0;
+    max-width: 520px;
+    margin: 2.5rem auto 1.5rem;
+    padding: 2rem 2.25rem;
 }
 
 .product-title {
-    font-size: 1.5rem;
-    color: #2c3e50;
-    margin-bottom: 1rem;
+    font-size: 2rem;
+    text-transform: capitalize;
+    padding-bottom: 0.7rem;
+    margin-bottom: 0.9rem;
+    border-bottom: 3px double var(--ink);
 }
 
-.product-description,
-.product-category,
-.product-quantity,
-.product-price {
-    font-size: 1rem;
+.product-description {
+    font-style: italic;
+    color: var(--ink-soft);
+    margin-bottom: 1.5rem;
 }
 
-.product-price {
-    font-weight: bold;
-    color: #007bff;
+.aboutpro-facts {
+    margin: 0;
+}
+
+.aboutpro-facts .ledger-row {
+    padding: 0.35rem 0;
+}
+
+.aboutpro-facts dt,
+.aboutpro-facts dd {
+    margin: 0;
+}
+
+.aboutpro-facts dd {
+    text-transform: capitalize;
 }

@@ -33,15 +33,15 @@ function Login() {
     return (
         <div className="login-container">
             <form className="login-form">
-                <h2>Please enter your login details</h2>
+                <h2>Log in</h2>
                 
                 <label>Email</label>
-                <input type="email" name="email" onChange={changeUser} />
+                <input type="email" name="email" onChange={changeUser} autoComplete="email" />
 
                 <label>Password</label>
-                <input type="password" name="password" onChange={changeUser} />
+                <input type="password" name="password" onChange={changeUser} autoComplete="current-password" />
 
-                <button onClick={login} type="submit">Login</button>
+                <button onClick={login} type="submit">Log in</button>
             </form>
         </div>
     );

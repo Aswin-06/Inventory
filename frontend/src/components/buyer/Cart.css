@@ -1,60 +1,75 @@
 .cart-container {
-    padding: 2rem;
-    max-width: 800px;
-    margin: auto;
-    font-family: 'Segoe UI', sans-serif;
-    color: #333;
+    max-width: 760px;
+    margin: 2.5rem auto;
+    padding: 2rem 2.25rem;
+    width: calc(100% - 2.5rem);
+}
+
+.cart-container h2 {
+    padding-bottom: 0.8rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px double var(--ink);
 }
 
 .cart-items {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
     gap: 1rem;
-    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.cart-empty {
+    color: var(--ink-soft);
+    font-style: italic;
     margin-bottom: 2rem;
 }
 
 .cart-item-link {
     text-decoration: none;
     color: inherit;
+    display: block;
 }
 
 .cart-item {
-    border: 2px solid #ccc;
-    border-radius: 10px;
-    padding: 1rem;
-    width: 160px;
-    background-color: #f9f9f9;
-    text-align: center;
-    transition: transform 0.2s;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--rule);
+    background: var(--sheet);
+    transition: border-color 0.2s, background 0.2s;
 }
 
-.cart-item:hover {
-    transform: scale(1.05);
-    border-color: #007bff;
+.cart-item h3 {
+    text-transform: capitalize;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.cart-item-link:hover .cart-item,
+.cart-item-link:focus-visible .cart-item {
+    border-color: var(--brass);
+    background: #fff;
 }
 
 .cart-summary {
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 3px double var(--ink);
 }
 
 .total-price {
-    font-size: 1.25rem;
-    font-weight: bold;
-    margin-bottom: 1rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    font-variant-numeric: lining-nums tabular-nums;
 }
 
 .buy-button {
-    padding: 0.5rem 1.5rem;
-    font-size: 1rem;
-    background-color: #28a745;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: background 0.3s;
+    background: var(--green);
+    border-color: var(--green);
 }
 
 .buy-button:hover {
-    background-color: #218838;
+    background: var(--sheet);
+    color: var(--green);
 }

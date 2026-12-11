@@ -35,16 +35,16 @@ function Register() {
         <div className="register-container">
             <form className="register-form">
                 <h2>Register</h2>
-                <label>Enter your name</label>
+                <label>Name</label>
                 <input type="text" name="name" onChange={changeUser} />
                 
-                <label>Enter your email</label>
+                <label>Email</label>
                 <input type="email" name="email" onChange={changeUser} />
                 
-                <label>Enter your password</label>
+                <label>Password</label>
                 <input type="password" name="password" onChange={changeUser} />
                 
-                <label>Choose your role</label>
+                <label>Role</label>
                 <div className="radio-group">
                     <label>
                         <input type="radio" name="role" value="buyer" onChange={changeUser} />

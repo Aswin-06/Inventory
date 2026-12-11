@@ -20,12 +20,22 @@ function AboutPro() {
     }, [id]);
 
     return (
-        <div className="aboutpro-container">
-            <h3 className="product-title">Product Name: {item.name}</h3>
-            <p className="product-description">Description: {item.descrip}</p>
-            <p className="product-category">Category: {item.category}</p>
-            <p className="product-quantity">Quantity: {item.quantity}</p>
-            <p className="product-price">Price: ₹{item.price}</p>
+        <div className="aboutpro-container frame">
+            <h3 className="product-title">{item.name}</h3>
+            <p className="product-description">{item.descrip}</p>
+            <dl className="aboutpro-facts">
+                {[
+                    ["Category", item.category],
+                    ["In stock", item.quantity],
+                    ["Price", item.price !== undefined ? `₹${item.price}` : ""],
+                ].map(([term, value]) => (
+                    <div className="ledger-row" key={term}>
+                        <dt className="term">{term}</dt>
+                        <span className="leader" aria-hidden="true"></span>
+                        <dd className="value">{value}</dd>
+                    </div>
+                ))}
+            </dl>
         </div>
     );
 }

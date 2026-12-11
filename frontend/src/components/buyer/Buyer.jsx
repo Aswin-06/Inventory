@@ -7,19 +7,23 @@ function Buyer() {
 
     return (
         <div className="buyer-container">
+            <header className="masthead">
+                <div className="masthead-inner">
+                    <span className="masthead-title">Shop</span>
+                    <div className="masthead-actions">
+                        <button onClick={(e) => {
+                            e.preventDefault();
+                            navigate("/cart");
+                        }}>Cart</button>
+
+                        <button className="btn-quiet" onClick={(e) => {
+                            e.preventDefault();
+                            navigate("/");
+                        }}>Log out</button>
+                    </div>
+                </div>
+            </header>
             <Product />
-
-            <div className="buyer-buttons">
-                <button onClick={(e) => {
-                    e.preventDefault();
-                    navigate("/");
-                }}>Log Out</button>
-
-                <button onClick={(e) => {
-                    e.preventDefault();
-                    navigate("/cart");
-                }}>Cart</button>
-            </div>
         </div>
     );
 }

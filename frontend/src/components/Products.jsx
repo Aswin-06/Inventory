@@ -24,7 +24,7 @@ function Product() {
 
     return (
         <div className="product-container">
-            <h2>Products Available</h2>
+            <h2>Available products</h2>
             <div className="product-grid">
                 {items.map((item) => (
                     <Link
@@ -34,6 +34,7 @@ function Product() {
                     >
                         <div className="product-card">
                             <p className="product-name">{item.name}</p>
+                            <span className="leader" aria-hidden="true"></span>
                             <p className="product-price">₹{item.price}</p>
                         </div>
                     </Link>

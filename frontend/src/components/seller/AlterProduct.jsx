@@ -1,7 +1,7 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import "./Alter.css"
+import "./AddProduct.css"
 
 function AlterProduct()
 {
@@ -45,25 +45,25 @@ function AlterProduct()
     }
 
     return(
-        <>
-            <h2>Enter the details of the product</h2>
-            <p>Enter the name of the product</p>
+        <form className="addproduct-form frame">
+            <h2>Edit product</h2>
+            <label>Name</label>
             <input type="text" name="name" value={item.name || ""} onChange={changeitem}/>
-            <p>Enter the description</p>
+            <label>Description</label>
             <input type="text" name="descrip" value={item.descrip || ""} onChange={changeitem} />
-            <p>Select the category of the product</p>
+            <label>Category</label>
             <select name="category" value={item.category || ""} onChange={changeitem}>
                 <option value="">Select</option>
                 <option value="food">Food</option>
                 <option value="electronics">Electronics</option>
                 <option value="stationary">Stationary</option>
             </select>
-            <p>Enter the quantity</p>
+            <label>Quantity</label>
             <input type="number" value={item.quantity || ""} name="quantity" onChange={changeitem} />
-            <p>Enter the price</p>
+            <label>Price (₹)</label>
             <input type="number" name="price" value={item.price || ""} onChange={changeitem}/>
-            <button onClick={additem}>Update Item</button>
-        </>
+            <button onClick={additem}>Save changes</button>
+        </form>
     )
 }
 

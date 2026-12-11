@@ -22,10 +22,14 @@ function About() {
     }, [id]);
 
     const tags = orders.map((order) => (
-        <div className="order-card" key={order.id}>
-            <h3>Name : {order.name}</h3>
-            <p>Email : {order.email}</p>
-            <p>Quantity : {order.quantity}</p>
+        <div className="order-card frame" key={order.id}>
+            <h3>{order.name}</h3>
+            <p className="order-email">{order.email}</p>
+            <div className="ledger-row">
+                <span className="term">Quantity</span>
+                <span className="leader" aria-hidden="true"></span>
+                <span className="value">{order.quantity}</span>
+            </div>
             <button
                 className="btn-delivered"
                 onClick={async (e) => {
@@ -52,9 +56,9 @@ function About() {
                         e.preventDefault();
                         navigate(`/alter/${id}`);
                     }}
-                    className="btn-action"
+                    className="btn-action btn-quiet"
                 >
-                    Alter Details
+                    Edit details
                 </button>
                 <button
                     onClick={async (e) => {
@@ -69,10 +73,13 @@ function About() {
                     }}
                     className="btn-action btn-danger"
                 >
-                    Delete Product
+                    Delete product
                 </button>
             </div>
-            <div className="orders-container">{tags}</div>
+            <section className="orders-container">
+                <h3 className="orders-heading">Open orders</h3>
+                {tags.length === 0 ? <p className="orders-empty">No orders yet. New orders appear here.</p> : <div className="orders-list">{tags}</div>}
+            </section>
         </>
     );
 }

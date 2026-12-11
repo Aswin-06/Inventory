@@ -7,8 +7,8 @@ function Home() {
     return (
         <div className="home-container">
             <div className="home-card">
-                <h2>Welcome to the Inventory App</h2>
-                <h4>Please login or register to buy items</h4>
+                <h2>The Inventory</h2>
+                <p className="home-lede">Log in or register to browse, order and manage items.</p>
 
                 <div className="button-group">
                     <button onClick={(e) => {
@@ -19,7 +19,7 @@ function Home() {
                     <button onClick={(e) => {
                         e.preventDefault();
                         navigate("/register");
-                    }}>Register</button>
+                    }} className="btn-quiet">Register</button>
                 </div>
             </div>
         </div>

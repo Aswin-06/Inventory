@@ -6,18 +6,23 @@ function Seller() {
     const navigate = useNavigate();
     return (
         <div className="seller-container">
-            <Product />
-            <div className="seller-buttons">
-                <button onClick={(e) => {
-                    e.preventDefault();
-                    navigate("/addproduct");
-                }}>Add product</button>
+            <header className="masthead">
+                <div className="masthead-inner">
+                    <span className="masthead-title">Seller desk</span>
+                    <div className="masthead-actions">
+                        <button onClick={(e) => {
+                            e.preventDefault();
+                            navigate("/addproduct");
+                        }}>Add product</button>
 
-                <button onClick={(e) => {
-                    e.preventDefault();
-                    navigate("/");
-                }}>Log Out</button>
-            </div>
+                        <button className="btn-quiet" onClick={(e) => {
+                            e.preventDefault();
+                            navigate("/");
+                        }}>Log out</button>
+                    </div>
+                </div>
+            </header>
+            <Product />
         </div>
     );
 }

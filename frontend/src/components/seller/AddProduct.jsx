@@ -34,16 +34,16 @@ function AddProduct() {
     };
 
     return (
-        <form className="addproduct-form">
-            <h2>Enter the details of the product</h2>
+        <form className="addproduct-form frame">
+            <h2>New product</h2>
 
-            <label>Enter the name of the product</label>
+            <label>Name</label>
             <input type="text" name="name" onChange={changeitem} />
 
-            <label>Enter the description</label>
+            <label>Description</label>
             <input type="text" name="descrip" onChange={changeitem} />
 
-            <label>Select the category of the product</label>
+            <label>Category</label>
             <select name="category" onChange={changeitem}>
                 <option value="">Select</option>
                 <option value="food">Food</option>
@@ -51,10 +51,10 @@ function AddProduct() {
                 <option value="stationary">Stationary</option>
             </select>
 
-            <label>Enter the quantity</label>
+            <label>Quantity</label>
             <input type="number" name="quantity" onChange={changeitem} />
 
-            <label>Enter the price</label>
+            <label>Price (₹)</label>
             <input type="number" name="price" onChange={changeitem} />
 
             <button onClick={additem} type="submit">Add Item</button>

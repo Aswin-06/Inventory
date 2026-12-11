@@ -41,19 +41,19 @@ function Cart() {
         <Link key={item.id} to={`${item.id}`} className="cart-item-link">
             <div className="cart-item">
                 <h3>{item.name}</h3>
-                <p>Price: ₹{item.price}</p>
-                <p>Quantity: {item.quantity}</p>
+                <div className="ledger-row"><span className="term">Price</span><span className="leader" aria-hidden="true"></span><span className="value">₹{item.price}</span></div>
+                <div className="ledger-row"><span className="term">Quantity</span><span className="leader" aria-hidden="true"></span><span className="value">{item.quantity}</span></div>
             </div>
         </Link>
     ));
 
     return (
-        <div className="cart-container">
-            <h2>Your Cart</h2>
-            <div className="cart-items">{tags}</div>
+        <div className="cart-container frame">
+            <h2>Your cart</h2>
+            {tags.length === 0 ? <p className="cart-empty">Your cart is empty. Add items from the shop.</p> : <div className="cart-items">{tags}</div>}
             <div className="cart-summary">
                 <p className="total-price">Total: ₹{price}</p>
-                <button onClick={buyItems} className="buy-button">Buy</button>
+                <button onClick={buyItems} className="buy-button">Buy all</button>
             </div>
         </div>
     );

@@ -67,17 +67,22 @@ function Buy() {
         <div className="buy-container">
             <AboutPro />
             <div className="buy-form">
-                <label>Quantity:</label>
+                <label htmlFor="qty">Quantity</label>
                 <input
+                    id="qty"
                     type="number"
                     value={quantity}
                     min="0"
                     onChange={(e) => alterquantity(Number(e.target.value))}
                 />
-                <p className="price">Total Price: ₹{item.price * quantity}</p>
+                <div className="ledger-row price">
+                    <span className="term">Total</span>
+                    <span className="leader" aria-hidden="true"></span>
+                    <span className="value">₹{(item.price || 0) * quantity}</span>
+                </div>
                 <div className="buy-buttons">
-                    <button onClick={order}>Place Order</button>
-                    <button onClick={addToCart}>Add to Cart</button>
+                    <button onClick={order}>Place order</button>
+                    <button onClick={addToCart} className="btn-quiet">Add to cart</button>
                 </div>
             </div>
         </div>
