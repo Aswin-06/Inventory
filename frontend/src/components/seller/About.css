@@ -1,69 +1,12 @@
-.action-buttons {
-    margin: 0 auto 2rem;
-    display: flex;
-    gap: 0.8rem;
-    justify-content: center;
-    flex-wrap: wrap;
-}
-
-.btn-danger {
-    background: var(--oxblood);
-    border-color: var(--oxblood);
-    color: var(--sheet);
-}
-
-.btn-danger:hover {
-    background: var(--sheet);
-    color: var(--oxblood);
-}
-
-.orders-container {
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 0 1.25rem 4rem;
-}
-
-.orders-heading {
-    padding-bottom: 0.6rem;
-    margin-bottom: 1.25rem;
-    border-bottom: 3px double var(--ink);
-}
-
-.orders-empty {
-    color: var(--ink-soft);
-    font-style: italic;
-}
-
-.orders-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 1.5rem;
-}
-
-.order-card {
-    padding: 1.25rem 1.4rem;
-}
-
-.order-card h3 {
-    text-transform: capitalize;
-    font-size: 1.25rem;
-}
-
-.order-email {
-    color: var(--ink-soft);
-    font-style: italic;
-    font-size: 0.9rem;
-    margin-bottom: 0.75rem;
-    overflow-wrap: anywhere;
-}
-
-.btn-delivered {
-    margin-top: 1rem;
-    background: var(--green);
-    border-color: var(--green);
-}
-
-.btn-delivered:hover {
-    background: var(--sheet);
-    color: var(--green);
-}
+.action-buttons { margin: 0 auto 2rem; display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
+.btn-danger { background: var(--danger); border-color: var(--danger); color: #fff; }
+.btn-danger:hover { background: var(--danger-dark); border-color: var(--danger-dark); color: #fff; }
+.orders-container { max-width: 760px; margin: 0 auto; padding: 0 1rem 4rem; }
+.orders-heading { margin-bottom: 1rem; }
+.orders-empty { color: var(--muted); }
+.orders-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+.order-card { padding: 1.25rem 1.4rem; }
+.order-card h3 { text-transform: capitalize; }
+.order-email { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.75rem; overflow-wrap: anywhere; }
+.btn-delivered { margin-top: 1rem; background: var(--success); border-color: var(--success); }
+.btn-delivered:hover { background: var(--success-dark); border-color: var(--success-dark); }

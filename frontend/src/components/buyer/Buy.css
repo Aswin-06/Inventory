@@ -1,35 +1,7 @@
-.buy-container {
-    padding-bottom: 3rem;
-}
-
-.buy-form {
-    max-width: 520px;
-    margin: 0 auto;
-    padding: 0 2.25rem;
-}
-
-.buy-form input[type="number"] {
-    max-width: 8rem;
-}
-
-.buy-form .price {
-    margin-top: 1.5rem;
-    padding-top: 0.9rem;
-    border-top: 3px double var(--ink);
-    font-size: 1.25rem;
-}
-
-.buy-form .price .term {
-    font-size: 1.1rem;
-}
-
-.buy-form .price .value {
-    font-weight: 700;
-}
-
-.buy-buttons {
-    display: flex;
-    gap: 0.8rem;
-    flex-wrap: wrap;
-    margin-top: 1.5rem;
-}
+.buy-container { padding-bottom: 3rem; }
+.buy-form { max-width: 520px; margin: 0 auto; padding: 0 1rem; width: 100%; }
+.buy-form input[type="number"] { max-width: 8rem; }
+.buy-form .price { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: 1.15rem; }
+.buy-form .price .term { font-size: 1rem; }
+.buy-form .price .value { font-weight: 600; }
+.buy-buttons { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.25rem; }
